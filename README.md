@@ -35,6 +35,10 @@ The dataset contains product-level inventory details such as:
 
 ---
 
+## 📊 Dataset Source
+- Kaggle: [Zepto Inventory Dataset](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset)
+
+---
 ## 🗂️ Database Schema
 
 ```sql
